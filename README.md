@@ -5,7 +5,7 @@
     <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg" />
   </a>
   <a href="https://github.com/WinstoneDev/xeed/blob/master/LICENSE" target="_blank">
-    <img alt="License: ISC" src="https://img.shields.io/badge/License-ISC-yellow.svg" />
+    <img alt="License: GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" />
   </a>
   <a href="https://twitter.com/winstonettv" target="_blank">
     <img alt="Twitter: winstonettv" src="https://img.shields.io/twitter/follow/winstonettv.svg?style=social" />
